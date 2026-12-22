@@ -8,10 +8,11 @@
 
 <title>Neha Kudale | Software Engineer</title>
 
-<link rel="stylesheet" href="style.css">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js");</script>
 
 
 </head>
@@ -21,11 +22,17 @@
 <!-- HEADER -->
 
 <header>
+    <div id="scroll-progress"></div>
     <nav>
 
         <h2>Neha Kudale<span>.</span></h2>
 
-        <ul>
+        <div class="nav-actions">
+            <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch to light theme">☀️</button>
+            <button type="button" id="menu-toggle" class="icon-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+        </div>
+
+        <ul id="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#about">About</a></li>
@@ -50,7 +57,7 @@
 
         <h1>Hi, I'm <span>Neha Kudale</span></h1>
 
-        <h2>Software Engineer | Full-Stack Developer</h2>
+        <h2 aria-label="Software Engineer | Full-Stack Developer"><span id="typing" aria-hidden="true">Software Engineer | Full-Stack Developer</span></h2>
 
         <p>
             Computer Science undergraduate with a 9.62 CGPA,
@@ -62,17 +69,17 @@
         <div class="stats">
 
             <div>
-                <h2>9.62</h2>
+                <h2 data-count="9.62" data-decimals="2">9.62</h2>
                 <p>CGPA</p>
             </div>
 
             <div>
-                <h2>3+</h2>
+                <h2 data-count="3" data-suffix="+">3+</h2>
                 <p>Live Projects</p>
             </div>
 
             <div>
-                <h2>6</h2>
+                <h2 data-count="6">6</h2>
                 <p>Hackathon Placements</p>
             </div>
 
@@ -198,12 +205,12 @@
         <div class="stats">
 
             <div>
-                <h2>9.62</h2>
+                <h2 data-count="9.62" data-decimals="2">9.62</h2>
                 <p>CGPA / 10</p>
             </div>
 
             <div>
-                <h2>3+</h2>
+                <h2 data-count="3" data-suffix="+">3+</h2>
                 <p>Live Projects</p>
             </div>
 
@@ -286,7 +293,7 @@
         <!-- PROJECT 1 -->
 
         <div class="project-card">
-            <a href="https://littlebrownieco.in/">
+            <a href="https://littlebrownieco.in/" target="_blank" rel="noopener noreferrer">
             <img
                 src="images/brownie-preview.png"
                 alt="Little Brownie Co. Website Preview"
@@ -323,7 +330,7 @@
                 Supabase | Cashfree | Vercel
             </p>
 
-            <a href="https://littlebrownieco.in">Live Website</a>
+            <a href="https://littlebrownieco.in" target="_blank" rel="noopener noreferrer">Live Website</a>
 
             <a href="https://github.com/neha28kudale"
                target="_blank"
@@ -336,7 +343,7 @@
 
         <div class="project-card">
 
-            <a href="https://cinebook-bookmymovie.vercel.app/"><img
+            <a href="https://cinebook-bookmymovie.vercel.app/" target="_blank" rel="noopener noreferrer"><img
                 src="images/cinebook-preview.png"
                 alt="CineBook Movie Booking Website Preview"
                 class="project-image"
@@ -367,7 +374,7 @@
                 React | TypeScript | Supabase |
                 PostgreSQL | Tailwind CSS
             </p>
-            <a href="https://cinebook-bookmymovie.vercel.app/">Live Website</a>
+            <a href="https://cinebook-bookmymovie.vercel.app/" target="_blank" rel="noopener noreferrer">Live Website</a>
 
             <a href="https://github.com/neha28kudale"
                target="_blank"
@@ -379,7 +386,7 @@
         <!-- PROJECT 3 -->
 
         <div class="project-card">
-            <a href="https://algoviz-dsa-visualizer.vercel.app/">
+            <a href="https://algoviz-dsa-visualizer.vercel.app/" target="_blank" rel="noopener noreferrer">
             <img
                 src="images/algoviz-preview.png"
                 alt="AlgoViz DSA Visualizer Website Preview"
@@ -411,7 +418,7 @@
                 React | TypeScript | Animations | Vite
             </p>
 
-            <a href="https://algoviz-dsa-visualizer.vercel.app/">Live Website </a>
+            <a href="https://algoviz-dsa-visualizer.vercel.app/" target="_blank" rel="noopener noreferrer">Live Website </a>
             <a href="https://github.com/neha28kudale"
                target="_blank"
                rel="noopener noreferrer">GitHub</a>
@@ -559,7 +566,11 @@
                 required
             ></textarea>
 
+            <small id="char-count">0 / 1000</small>
+
             <button type="submit">Send Message</button>
+
+            <p id="form-status" role="status"></p>
 
         </form>
 
@@ -576,14 +587,17 @@
 
     <p>Designed & engineered in Pune.</p>
 
-    <p>© 2026 Neha Kudale. All rights reserved.</p>
+    <p>© <span id="year">2026</span> Neha Kudale. All rights reserved.</p>
 
 </footer>
 
+
+<button type="button" id="back-to-top" aria-label="Back to top">↑</button>
 
 <!-- JAVASCRIPT -->
 
 <script src="script.js"></script>
 
 
-</body> </html>
+</body>
+</html>
