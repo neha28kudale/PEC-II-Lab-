@@ -140,3 +140,15 @@ form.addEventListener("submit", (e) => {
 
 /* 8. Current year in footer */
 $("#year").textContent = new Date().getFullYear();
+
+/*
+What I have used : 
+- DOM manipulation for the mobile menu, footer year and character count, by changing classes and text.
+- Event listeners to handle click, scroll, input, keypress and form submit actions.
+- localStorage to remember the dark or light theme.
+- Scroll position calculations for the progress bar, current section highlight and back-to-top button.
+- setTimeout for the typing effect.
+- IntersectionObserver to start animations when elements appear on screen.
+- requestAnimationFrame for the counting numbers.
+- Form validation to block empty fields, and a mailto link to open the email app."
+*/
